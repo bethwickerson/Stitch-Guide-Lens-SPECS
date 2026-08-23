@@ -1,0 +1,79 @@
+- !<AssetImportMetadata/4c61ddd6-cf1a-4f75-bf6e-17fb05dfe71d>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 6f70e0ca-74f0-4fa3-aafc-ff23df6e7831
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 6f70e0ca-74f0-4fa3-aafc-ff23df6e7831
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 238bd03d-a512-406b-b5c8-6740db2d9f20
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/238bd03d-a512-406b-b5c8-6740db2d9f20>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  ComponentUid: b9f1ad5b-739d-4aad-ae40-1a28bd7b8897
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    cooldownMs: false
+    dwellMs: false
+    heightCm: false
+    hoverOnly: false
+    hoverPlateScale: false
+    labelDark: false
+    labelSize: false
+    ringMaterial: false
+    ringMesh: false
+    ringRadiusCm: false
+    ringTrackMaterial: false
+    widthCm: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - widthCm: !<float> 17.000000
+      heightCm: 4.600000
+      dwellMs: !<float> 700.000000
+      cooldownMs: !<float> 400.000000
+      labelSize: !<float> 15.000000
+      labelDark: false
+      hoverPlateScale: 1.050000
+      ringMesh: !<reference.RenderMesh> 00000000-0000-0000-0000-000000000000
+      ringMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      ringTrackMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      ringRadiusCm: !<float> 0.000000
+      hoverOnly: false
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input float widthCm = 17 {"hint":"Zone width in cm, in panel-local space."}'
+    - '// @input float heightCm = 4.6 {"hint":"Zone height in cm, in panel-local space."}'
+    - '// @input float dwellMs = 700 {"hint":"Milliseconds of held gaze required to fire."}'
+    - '// @input float cooldownMs = 400 {"hint":"Milliseconds after firing during which gaze is ignored, so a lingering look cannot double-fire."}'
+    - '// @input float labelSize = 15 {"hint":"Text size for the Label child."}'
+    - '// @input bool labelDark {"hint":"Label sits on a bright plate, so keep it dark and do not recolour it on gaze - the progress bar carries the gaze feedback instead."}'
+    - '// @input float hoverPlateScale = 1.05 {"hint":"Plate grows by this factor while gaze is inside the zone. Set to 1 to keep the plate a constant size - use that where several zones sit side by side and should read as equal-sized boxes."}'
+    - '// @input Asset.RenderMesh ringMesh {"hint":"Unit quad mesh used for the progress ring segments."}'
+    - '// @input Asset.Material ringMaterial {"hint":"Material for a filled progress ring segment."}'
+    - '// @input Asset.Material ringTrackMaterial {"hint":"Material for an unfilled progress ring segment - the always-visible track."}'
+    - '// @input float ringRadiusCm {"hint":"Ring radius in panel-local cm. 0 uses the shared RingSpec radius. Set this per zone where one control should read larger than the rest - the dash chord and thickness scale with it, so the ring keeps the same dash rhythm at any size."}'
+    - '// @input bool hoverOnly {"hint":"Report gaze but never fire. Use for anything the user needs to LOOK at to read - a zone that activates on gaze cannot be browsed, because reading it and choosing it are the same gesture."}'

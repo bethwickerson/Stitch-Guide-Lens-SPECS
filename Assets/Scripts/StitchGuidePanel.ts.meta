@@ -1,0 +1,80 @@
+- !<AssetImportMetadata/9ea8a02b-8c5c-4b15-80dd-c543f11694c1>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 6642560d-1c6d-4e67-9f72-b45f355207a1
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 6642560d-1c6d-4e67-9f72-b45f355207a1
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> d0908a57-2fc2-42ba-ad97-43d7becd9de3
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/d0908a57-2fc2-42ba-ad97-43d7becd9de3>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  ComponentUid: cfa16bb4-8919-4340-b554-b27d646f8d7a
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    descYNoImage: false
+    descYWithImage: false
+    patternImageIds: false
+    patternImages: false
+    stitchImageIds: false
+    stitchImages: false
+    zoneBack: false
+    zoneHelp: false
+    zoneNext: false
+    zoneNextRound: false
+    zoneResume: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - zoneBack: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      zoneNext: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+      zoneNextRound: !<MappingBased.AssignableType_3> 00000000-0000-0000-0000-000000000000
+      zoneHelp: !<MappingBased.AssignableType_4> 00000000-0000-0000-0000-000000000000
+      zoneResume: !<MappingBased.AssignableType_5> 00000000-0000-0000-0000-000000000000
+      stitchImageIds: !<string[]>
+        []
+      stitchImages: !<reference.Texture[]>
+        []
+      patternImageIds: !<string[]>
+        []
+      patternImages: !<reference.Texture[]>
+        []
+      descYWithImage: !<float> -5.000000
+      descYNoImage: 3.500000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input AssignableType_1 zoneBack {"hint":"The BACK dwell zone in the bottom strip."}'
+    - '// @input AssignableType_2 zoneNext {"hint":"The NEXT dwell zone in the bottom strip."}'
+    - '// @input AssignableType_3 zoneNextRound {"hint":"The Next Round row at the bottom of the panel."}'
+    - '// @input AssignableType_4 zoneHelp {"hint":"The ? icon in the top right. Opens the stitch info panel on dwell."}'
+    - '// @input AssignableType_5 zoneResume {"hint":"The RESUME row on the info panel."}'
+    - "// @input string[] stitchImageIds = {} {\"hint\":\"Stitch ids, one per image, in the same order as stitchImages. 'sc', 'dec', and so on.\"}"
+    - '// @input Asset.Texture[] stitchImages = {} {"hint":"One image per stitch type, in the same order as stitchImageIds."}'
+    - '// @input string[] patternImageIds = {} {"hint":"Pattern ids, one per finished-piece image, in the same order as patternImages."}'
+    - '// @input Asset.Texture[] patternImages = {} {"hint":"A photo of the finished piece per pattern, in the same order as patternImageIds."}'
+    - '// @input float descYWithImage = -5.9 {"hint":"Description y (panel-local cm) when an image is shown above it."}'
+    - '// @input float descYNoImage = 3.5 {"hint":"Description y when this stitch has no image yet. It moves up to fill the space rather than leaving a hole where the picture would go."}'

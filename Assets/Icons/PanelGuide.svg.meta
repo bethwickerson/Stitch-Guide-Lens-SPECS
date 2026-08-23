@@ -1,0 +1,16 @@
+- !<AssetImportMetadata/9c245fdd-f5bd-426b-b5ab-6a051762b018>
+  ImportedAssetIds:
+    VectorComposite: !<reference> 2cc8ae92-41d3-422b-bfc3-1e83a6b37540
+  ImporterName: VectorCompositeImporter
+  PrimaryAsset: !<reference> 2cc8ae92-41d3-422b-bfc3-1e83a6b37540
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000

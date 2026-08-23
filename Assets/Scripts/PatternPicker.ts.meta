@@ -1,0 +1,71 @@
+- !<AssetImportMetadata/65560553-9f37-4e06-9a72-e1863c2c367f>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 75993020-2940-4227-9b0f-6a805f87ce5d
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 75993020-2940-4227-9b0f-6a805f87ce5d
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> d20fb8d5-e6c0-496e-8cb9-fb2def7eb82c
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/d20fb8d5-e6c0-496e-8cb9-fb2def7eb82c>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  ComponentUid: 53be3781-b441-49e4-869b-bd90a265d148
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    arrowBack: false
+    arrowNext: false
+    cards: false
+    confirmRow: false
+    dotMesh: false
+    dotOffMaterial: false
+    dotOnMaterial: false
+    dotSizeCm: false
+    dotSpacingCm: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - cards: !<reference.SceneObject[]>
+        []
+      arrowBack: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      arrowNext: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+      confirmRow: !<MappingBased.AssignableType_3> 00000000-0000-0000-0000-000000000000
+      dotMesh: !<reference.RenderMesh> 00000000-0000-0000-0000-000000000000
+      dotOnMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      dotOffMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      dotSizeCm: 0.700000
+      dotSpacingCm: !<float> 2.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input SceneObject[] cards = {} {"hint":"One card slot per visible row of the carousel, top to bottom. Slots are windows onto the pattern list, not patterns - the arrows scroll the list through them."}'
+    - '// @input AssignableType_1 arrowBack {"hint":"Scrolls the carousel toward the start of the list."}'
+    - '// @input AssignableType_2 arrowNext {"hint":"Scrolls the carousel toward the end of the list."}'
+    - '// @input AssignableType_3 confirmRow {"hint":"The CONFIRM row. The only control here that starts a pattern."}'
+    - '// @input Asset.RenderMesh dotMesh {"hint":"Unit quad used for each position dot."}'
+    - '// @input Asset.Material dotOnMaterial {"hint":"Material for the dot of the pattern currently on screen."}'
+    - '// @input Asset.Material dotOffMaterial {"hint":"Material for the dots of the patterns not on screen."}'
+    - '// @input float dotSizeCm = 0.7 {"hint":"Diameter of one position dot in panel-local cm."}'
+    - '// @input float dotSpacingCm = 2 {"hint":"Centre-to-centre spacing between position dots, in panel-local cm."}'
